@@ -236,6 +236,8 @@ json.dump(sorted(leaf_paths(DEFAULT_CONFIG)), sys.stdout, indent=2)
           echo "PASS: base package clean"
 
           echo "=== All extraPythonPackages checks passed ==="
+	'';
+
         # Verify HERMES_MANAGED=home-manager guard works on mutation commands
         home-manager-guard = pkgs.runCommand "hermes-home-manager-guard" { } ''
           set -e
